@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+onload="
+fetch('/your-known-authenticated-endpoint', {
+   credentials: 'include'
+})
+.then(r => {
+   document.body.textContent = 'HTTP Status: ' + r.status;
+});
+">
+</svg>
+SVG namespace
+ 
+Replace /your-known-authenticated-endpoint with an actual GET endpoint from your application.
